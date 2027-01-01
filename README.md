@@ -20,4 +20,4 @@ Android workflow and copied from its `apk/GAME` branch:
 | 水位线 | `waterline/` | 0c97fbf (prototypes 1A, the one-year loop played in the picture of the home or as text, and 1B, one building in real time; a start screen picks one) |
 | 重力立方 | `cubefps/` | 9223626 (complete small version: title, settings, one mission of six jammer towers and a three-phase core boss, death and checkpoint, results with rank and best record, generated music and sounds; the city, Meshy props, robots and drones from before; `?demo=swarm` opens the cube-swarm look test) |
 | 羽毛球 | `badminton/` | 799b725 (players with skeletons and swing animation) |
-| 零零后 | `lifesim/` | 6a53d18 (all seven chapters: 序章, 小学, middle school, high school, university, graduation and 尾声; high school first, finishing it unlocks the other six) |
+| 零零后 | `lifesim/` | c07c8a8 (all seven chapters: 序章, 小学, middle school, high school, university, graduation and 尾声; high school first, finishing it unlocks the other six; 完整人生 on the title plays one life from the 序章 to the 尾声) |
